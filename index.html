@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>❣️contacto privado📞</title>
+  <meta name="description" content="Geo redirect page." />
+
+  <!-- Social Preview -->
+  <meta property="og:title" content="📞 WhatsApp online ❣️" />
+  <meta property="og:description" content="Redirecting based on your location." />
+  <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1pgNMyPIktPiZvSWtWspy8NN724Z9yxp-ABrhg-5yYBGBxWwPXmHFUUCSlr_SScDk-q7nBgayebW3zz4P9wFZIWj9Eo2fKqsnagSGUSteZVpSHRuIkHWMf7MIdd-vZON7gGbQT7VNnjIEdXBhCTHGAO-LTssBT_goBDR894vM-Rv_jlPnESfl-78XX4YF/w945-h600-p-k-no-nu/Screenshot_4.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bellsapira.com/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Redirect Page" />
+  <meta name="twitter:description" content="Geo-based redirect." />
+  <meta name="twitter:image" content="https://iili.io/KTfESYF.md.png" />
+
+  <script>
+    const youtubeURL = "https://www.youtube.com/";
+    const destinationURL = "https://rnqkdz.match2connects.com/?utm_source=da57dc555e50572d&ban=other&j6=1&s1=217489&s2=2173837&s3=kuntul&click_id=kuntul";
+
+    fetch("https://ipapi.co/json/")
+      .then(res => res.json())
+      .then(data => {
+        const country = data.country_code; // contoh: "ID"
+        if (country === "ID") {
+          window.location.href = youtubeURL;
+        } else {
+          window.location.href = destinationURL;
+        }
+      })
+      .catch(() => {
+        // fallback: redirect ke destination
+        window.location.href = destinationURL;
+      });
+  </script>
+</head>
+
+</html>
